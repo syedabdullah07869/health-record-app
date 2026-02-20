@@ -27,7 +27,7 @@ export default function Login(props) {
       }
     };
     auth();
-  });
+  }, []);
 
   const handlePatientLogin = async (healthID, password) => {
     setLoading(true);

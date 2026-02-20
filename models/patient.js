@@ -1,5 +1,5 @@
 const mongoose = require("mongoose");
-const bcrypt = require("bcrypt");
+const bcrypt = require("bcryptjs");
 const { isEmail, isMobilePhone } = require("validator");
 const prescriptionSchema = require("./prescription");
 const res = require("express/lib/response");

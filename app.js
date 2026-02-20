@@ -31,11 +31,11 @@ mongoose
     app.listen(port);
     app.get("/", (req, res) => {
       res.send(
-        "Something Went Wrong! Please Try again after some time, if problem persists please contact us."
+        "Something Went Wrong! Please Try again after some time, if problem persists please contact us.",
       );
     });
   });
-app.get("/",(req,res)=>res.send("Server is listening at 5000 port"));
+app.get("/", (req, res) => res.send("Server is listening at 5000 port"));
 app.use(authRoutes);
 app.use(registerRoute);
 app.use(doctorRoute);

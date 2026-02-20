@@ -1,4 +1,4 @@
-const bcrypt = require("bcrypt");
+const bcrypt = require("bcryptjs");
 async function genPassword(password) {
   const salt = await bcrypt.genSalt();
   password = await bcrypt.hash(password, salt);
